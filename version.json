@@ -1,0 +1,10 @@
+{
+  "codigo": 5,
+  "version": "0.5",
+  "fecha": "2027-01-01",
+  "notas": [
+    "Aviso cuando hay una versión nueva, con sus novedades",
+    "La página de invitaciones ya viene configurada",
+    "Amigo de prueba, para probar la app con un solo móvil"
+  ]
+}
