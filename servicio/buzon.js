@@ -1,4 +1,5 @@
 // andandará: servicio de mensajes propio (Cloudflare Workers, plan gratuito).
+// Cada cambio en este repositorio lo vuelve a publicar Cloudflare por sí solo (ver wrangler.jsonc).
 // Guarda como mucho 12 horas mensajes YA cifrados por los móviles y los entrega al buzón de destino. No tiene claves: no puede leerlos.
 import { DurableObject } from 'cloudflare:workers';
 
