@@ -13,7 +13,7 @@ export default {
   async fetch(pet, env) {
     const u = new URL(pet.url), [, buzon, que = ''] = u.pathname.split('/'), origen = pet.headers.get('Origin');
     if (!buzon) return di(200, 'Servicio de mensajes de andandará en marcha');
-    if (origen && origen !== WEB && !(env.LOCAL && /^http:\/\/127\.0\.0\.1/.test(origen))) return di(403, 'Solo para andandará');
+    if (origen && origen !== WEB && !(env.LOCAL && /^http:\/\/(127\.0\.0\.1|localhost)/.test(origen))) return di(403, 'Solo para andandará');
     if (!BUZON.test(buzon)) return di(404, 'No existe');
     const post = pet.method === 'POST' && !que, lee = pet.method === 'GET' && (que === 'json' || que === 'ws');
     if (!post && !lee) return di(405, 'No admitido');

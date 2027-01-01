@@ -1,10 +1,12 @@
 {
-  "codigo": 16,
-  "version": "0.14.1",
+  "codigo": 17,
+  "version": "0.15",
   "fecha": "2027-01-01",
   "notas": [
-    "Corregido: las invitaciones cortas no se encontraban al abrirlas",
-    "Ayuda con buscador en el menú",
-    "Ya se puede invitar a amigos con iPhone"
-  ]
+    "Servicio de mensajes propio: más rápido y sin el tope de 250 mensajes al día",
+    "El iPhone ya puede enviar y conectar con vosotros",
+    "La app puede actualizarse sola y enseñarte las novedades",
+    "Importante: todo el grupo tiene que instalar esta versión"
+  ],
+  "sha": "809403d1ccd9c07f944fcbd8c02c97b47fd57c1c5eb58bbc29c48c06619f6237"
 }

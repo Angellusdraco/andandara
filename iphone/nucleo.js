@@ -79,12 +79,14 @@ class Nucleo {
   todos() { const o = [...this.s.mios], v = new Set(o.map(l => l.id)); for (const c of [true, false]) for (const a of this.s.amigos) for (const l of this.ram(a).lugares) if (l.conj === c && !v.has(l.id)) { v.add(l.id); o.push({ ...l, de: a }) } return o }
   async abreRegs(a) { const r = this.ram(a); if (!r.llave) return; r.lugares = []; for (const g of a.regs) try { r.lugares.push(leeLugar(await C.abre(r.llave, C.de64(a.sc), C.de64(g.b)))) } catch { /* ilegible */ } }
   /** De uno en uno y en orden, aunque lleguen muchos a la vez. */
-  recibe(t) { return this.cola = this.cola.then(() => this.procesa(t)).catch(() => { /* falso o dañado */ }).then(() => this.m.cambia()) }
+  /** Queda alguien que solo usa ntfy.sh, o una invitación que puede contestarse por allí. */
+  ajenos() { return this.s.amigos.some(a => !a.propio) }
+  recibe(t, propio) { return this.cola = this.cola.then(() => { this.porPropio = propio; return this.procesa(t) }).catch(() => { /* falso o dañado */ }).then(() => this.m.cambia()) }
   async procesa(t) {
     if (t.length < 12 || t[0] !== 0x4e) return; const k = C.b64(t.slice(2, 10)), c = t.slice(10);
-    if (t[1] === 2) { for (const a of this.s.amigos) if (a.st === INVITADO && C.b64(await C.marca(C.de64(a.p))) === k) { const x = {}; this.lee(x, await C.abre(C.de64(a.cd), C.de64(a.cp), c)); if (x.inv !== a.inv) return; Object.assign(a, { sp: x.sp, sc: x.sc, buz: x.buz, inv: '', corta: '', st: SIN_VERIFICAR }); this.m.avisa('info', a, a.nom + ' ha aceptado. Comparad el número'); return } return }
+    if (t[1] === 2) { for (const a of this.s.amigos) if (a.st === INVITADO && C.b64(await C.marca(C.de64(a.p))) === k) { const x = {}; this.lee(x, await C.abre(C.de64(a.cd), C.de64(a.cp), c)); if (x.inv !== a.inv) return; Object.assign(a, { sp: x.sp, sc: x.sc, buz: x.buz, inv: '', corta: '', st: SIN_VERIFICAR, propio: !!this.porPropio }); this.m.avisa('info', a, a.nom + ' ha aceptado. Comparad el número'); return } return }
     if (t[1] !== 3) return; let a = null; for (const x of this.s.amigos) if (x.sp && x.st >= SIN_VERIFICAR && C.b64(await C.marca(C.de64(x.sp))) === k) a = x; if (!a) return;
-    const sp = C.de64(a.sp), b = await C.descifra(await C.transporte(C.de64(a.d), C.de64(a.p), sp), sp, c), nonce = C.b64(c.slice(0, 12)); if (a.vistos.includes(nonce)) return; a.vistos.unshift(nonce); a.vistos.length = Math.min(a.vistos.length, 400);
+    const sp = C.de64(a.sp), b = await C.descifra(await C.transporte(C.de64(a.d), C.de64(a.p), sp), sp, c), nonce = C.b64(c.slice(0, 12)); if (this.porPropio) a.propio = true; if (a.vistos.includes(nonce)) return; a.vistos.unshift(nonce); a.vistos.length = Math.min(a.vistos.length, 400);
     let tipo = b[0], d = b.slice(5), ts = vista(b).getUint32(1) * 1000; const ahora = this.m.ahora(), edad = ahora - ts; if (edad > 2 * DIA || edad < -DIA) return; a.oido = true; const r = this.ram(a);
     if (tipo === T.OK) { const id = vista(d).getInt32(0); a.pend = a.pend.filter(p => p.id !== id); return }
     if (tipo === T.FIABLE) { const id = vista(d).getInt32(0); tipo = d[4]; d = d.slice(5); if (a.st !== ACTIVO && tipo !== T.HOLA) return; await this.manda(a, T.OK, buf(4, v => v.setInt32(0, id))); if (a.hechos.includes(id)) return; a.hechos.unshift(id); a.hechos.length = Math.min(a.hechos.length, 300) }

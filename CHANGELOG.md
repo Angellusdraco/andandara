@@ -4,10 +4,12 @@ Versiones de prueba para Android 13 o superior.
 
 **Numeración:** el segundo número sube con cada función nueva (0.7, 0.8…) y se añade un tercero si solo hay correcciones (0.8.1). La 1.0 será la primera versión estable, probada en varios móviles reales.
 
-## iPhone 0.14.4 (1 de enero de 2027)
+## 0.15 (1 de enero de 2027)
 
-- El iPhone ya puede enviar: sus mensajes, cifrados, pasan por un relevo propio que no los lee ni los guarda.
-- Al abrir la app se vuelve a enviar lo que nadie haya confirmado, como una invitación aceptada.
+- Servicio de mensajes propio en Cloudflare, para Android y iPhone. Reparte los mensajes ya cifrados, no puede leerlos y los borra a las 12 horas. Desaparece el tope de 250 mensajes al día.
+- El iPhone ya puede enviar: ubicación, zumbidos, lugares e invitaciones aceptadas.
+- La app de Android puede actualizarse sola, con tu permiso, y enseña las novedades al terminar. Solo acepta versiones con su misma firma.
+- Con amigos que aún tengan una versión anterior, la app de Android sigue usando también ntfy.sh. El iPhone solo conecta con Android 0.15 o superior.
 
 ## 0.14.1 (1 de enero de 2027)
 
