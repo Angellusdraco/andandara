@@ -1,10 +1,11 @@
 {
-  "codigo": 8,
-  "version": "0.8",
+  "codigo": 10,
+  "version": "0.10",
   "fecha": "2027-01-01",
   "notas": [
-    "Zumbido nuevo: fuerte desde el primer segundo, con vibración casi continua y linterna",
-    "Perfil con foto: la recortas a tu gusto y la ve todo tu grupo",
-    "Recorte también para las fotos que pones a tus amigos"
+    "Corregido: el zumbido no sonaba, solo vibraba",
+    "Ubicación en directo, o cada 5, 10, 15 o 30 minutos, o el intervalo que tú quieras",
+    "Mapa a pantalla completa",
+    "Lista de lugares favoritos, lugares conjuntos y lugares solo para ti"
   ]
 }

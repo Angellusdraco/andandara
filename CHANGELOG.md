@@ -4,6 +4,26 @@ Versiones de prueba para Android 13 o superior.
 
 **Numeración:** el segundo número sube con cada función nueva (0.7, 0.8…) y se añade un tercero si solo hay correcciones (0.8.1). La 1.0 será la primera versión estable, probada en varios móviles reales.
 
+## 0.10 (1 de enero de 2027)
+
+- Corregido: el zumbido no sonaba en ninguna versión, solo vibraba.
+- Ubicación en directo: se actualiza cada 20 segundos mientras hay movimiento.
+- Programar admite 5, 10, 15 y 30 minutos, más horas, o el intervalo y la duración que quieras.
+- Quien recibe una ubicación programada también puede pararla.
+- Botón para ver el mapa a pantalla completa.
+- Un solo acceso a los lugares: el botón de la estrella, que en la ficha de un amigo muestra los suyos.
+- Corregido: un lugar conjunto podía llegar como compartido.
+
+## 0.9 (1 de enero de 2027)
+
+- Botón Lugares en el inicio: lista de favoritos con quién añadió cada uno.
+- Botón Lugares en cada amigo, con los que ha compartido.
+- Al tocar un lugar, el mapa va hasta allí y se abre su ficha: dirección, Maps, cómo llegar y cambios.
+- Lugares conjuntos: cualquiera del grupo puede cambiarlos.
+- Lugares solo para ti: eliges si compartes cada uno.
+- El zumbido tiene un nuevo sonido al ritmo de la vibración.
+- El zumbido puede sonar con No molestar, si le das permiso.
+
 ## 0.8 (1 de enero de 2027)
 
 - Zumbido rehecho: suena fuerte desde el primer segundo y llega al máximo en 12, con vibración casi continua y destellos de linterna.
