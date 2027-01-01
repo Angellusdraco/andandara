@@ -4,6 +4,11 @@ Versiones de prueba para Android 13 o superior.
 
 **Numeración:** el segundo número sube con cada función nueva (0.7, 0.8…) y se añade un tercero si solo hay correcciones (0.8.1). La 1.0 será la primera versión estable, probada en varios móviles reales.
 
+## iPhone 0.14.2 (1 de enero de 2027)
+
+- Corregido: lo que enviaba el iPhone no llegaba a los demás, así que aceptar una invitación no servía de nada.
+- Al abrir la app se vuelve a enviar lo que no haya confirmado nadie.
+
 ## 0.14.1 (1 de enero de 2027)
 
 - Corregido: al abrir una invitación corta salía «No se encuentra la invitación» aunque fuera válida, en iPhone y en Android.
