@@ -1,12 +1,10 @@
 {
-  "codigo": 12,
-  "version": "0.12",
+  "codigo": 14,
+  "version": "0.13.1",
   "fecha": "2027-01-01",
   "notas": [
-    "Nueva imagen: el mapa ocupa toda la pantalla y lo demás flota encima",
-    "Zumbido grave, con tres sonidos para elegir",
-    "Corregido: llegaban zumbidos que nadie había enviado",
-    "Más privacidad: la app no muestra tu mapa en la lista de recientes",
-    "Menos consumo al guardar datos"
+    "Corregido: en pausa no llegaban los zumbidos",
+    "Enlaces de invitación cortos, con vista previa en WhatsApp",
+    "Las invitaciones sin aceptar caducan a los 7 días"
   ]
 }

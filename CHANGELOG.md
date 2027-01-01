@@ -4,6 +4,17 @@ Versiones de prueba para Android 13 o superior.
 
 **Numeración:** el segundo número sube con cada función nueva (0.7, 0.8…) y se añade un tercero si solo hay correcciones (0.8.1). La 1.0 será la primera versión estable, probada en varios móviles reales.
 
+## 0.13.1 (1 de enero de 2027)
+
+- Corregido: los zumbidos llegan aunque estés en pausa, sin ubicación o con el móvil recién reiniciado.
+- Para dejar de recibirlos de alguien, está la opción «Puede enviarme zumbidos» en su ficha.
+
+## 0.13 (1 de enero de 2027)
+
+- El enlace de invitación es corto: la invitación viaja cifrada aparte.
+- Vista previa con imagen al compartir el enlace.
+- Las invitaciones cortas caducan a los 7 días. Los enlaces largos ya enviados siguen valiendo.
+
 ## 0.12 (1 de enero de 2027)
 
 - El zumbido tiene un sonido grave, sin agudos, y se puede elegir entre tres.
