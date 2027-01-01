@@ -4,10 +4,10 @@ Versiones de prueba para Android 13 o superior.
 
 **Numeración:** el segundo número sube con cada función nueva (0.7, 0.8…) y se añade un tercero si solo hay correcciones (0.8.1). La 1.0 será la primera versión estable, probada en varios móviles reales.
 
-## iPhone 0.14.3 (1 de enero de 2027)
+## iPhone 0.14.4 (1 de enero de 2027)
 
-- Aviso: de momento el iPhone recibe, pero no puede enviar. El servicio de mensajes ha dejado de admitir envíos desde páginas web y hace falta un relevo propio, que está en preparación.
-- Al abrir la app se volverá a enviar lo que nadie haya confirmado.
+- El iPhone ya puede enviar: sus mensajes, cifrados, pasan por un relevo propio que no los lee ni los guarda.
+- Al abrir la app se vuelve a enviar lo que nadie haya confirmado, como una invitación aceptada.
 
 ## 0.14.1 (1 de enero de 2027)
 
