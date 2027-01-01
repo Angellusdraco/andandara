@@ -1,0 +1,9 @@
+{
+  // Servicio de mensajes de andandará. Cloudflare lo publica solo desde este repositorio.
+  "name": "andandara",
+  "main": "servicio/buzon.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "durable_objects": { "bindings": [{ "name": "BUZON", "class_name": "Buzon" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Buzon"] }]
+}
