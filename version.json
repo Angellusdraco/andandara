@@ -1,10 +1,10 @@
 {
-  "codigo": 7,
-  "version": "0.7",
+  "codigo": 8,
+  "version": "0.8",
   "fecha": "2027-01-01",
   "notas": [
-    "Elige cuánto mide cada lugar favorito, de 100 a 500 metros, y míralo dibujado en el mapa",
-    "Cambia el nombre, el sitio o el tamaño de tus lugares y de tu casa",
-    "Los avisos de salida tienen en cuenta ese tamaño"
+    "Zumbido nuevo: fuerte desde el primer segundo, con vibración casi continua y linterna",
+    "Perfil con foto: la recortas a tu gusto y la ve todo tu grupo",
+    "Recorte también para las fotos que pones a tus amigos"
   ]
 }

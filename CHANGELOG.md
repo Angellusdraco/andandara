@@ -2,6 +2,16 @@
 
 Versiones de prueba para Android 13 o superior.
 
+**Numeración:** el segundo número sube con cada función nueva (0.7, 0.8…) y se añade un tercero si solo hay correcciones (0.8.1). La 1.0 será la primera versión estable, probada en varios móviles reales.
+
+## 0.8 (1 de enero de 2027)
+
+- Zumbido rehecho: suena fuerte desde el primer segundo y llega al máximo en 12, con vibración casi continua y destellos de linterna.
+- Botón para probar tu propio zumbido en Ajustes.
+- Mi perfil: nombre, datos y una foto que ve todo tu grupo.
+- Las fotos se pueden mover, ampliar, girar y recortar.
+- Si le pones otra foto a un amigo, tú verás la tuya.
+
 ## 0.7 (1 de enero de 2027)
 
 - Al guardar un lugar puedes elegir cuánto mide, de 100 a 500 metros, con la zona dibujada en el mapa.
