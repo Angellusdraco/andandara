@@ -2,6 +2,19 @@
 
 Versiones de prueba para Android 13 o superior.
 
+## 0.6 (1 de enero de 2027)
+
+- El zumbido suena cada vez más fuerte y más seguido, también con el móvil en silencio, hasta que se confirma con «Estoy aquí» o pasa 1 minuto.
+- Quien zumba ve si la otra persona lo ha confirmado.
+- Botones nuevos: Zumbar, actualizar a tu amigo y actualizarte tú. El mapa se acerca al máximo.
+- Dirección de cada ubicación, para copiarla, abrirla en Maps o compartir la tuya.
+- Al tocar el icono de un amigo con la ubicación recién actualizada, Maps calcula la ruta.
+- Fotos para reconocer a tus amigos. Se guardan solo en tu móvil.
+- La pantalla de inicio muestra tu ubicación.
+- Los datos guardados se abren solos; desaparecen los botones «Abrir datos» y «Cerrar datos».
+- Corregido: las rutas pedidas no se veían en el mapa.
+- Corregido: los nombres largos salían cortados.
+
 ## 0.5 (1 de enero de 2027)
 
 - Aviso dentro de la app cuando hay una versión nueva, con sus novedades.
