@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-FW3Aad1Hi0M0YPG+8I+tHBsnu8g9ZNc/Ux6iBuKxgNY='; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#0E2A2B">
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-RC5SkUlNH40VE1EVOupJxMZkd7b6jvUDkcj/Anw5XCA='; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#0E2A2B">
 <meta property="og:type" content="website"><meta property="og:title" content="Te invito a andandará"><meta property="og:description" content="Entra en mi grupo para saber dónde estamos."><meta property="og:image" content="https://angellusdraco.github.io/andandara/vista.png"><meta property="og:image:width" content="600"><meta property="og:image:height" content="600"><meta property="og:url" content="https://angellusdraco.github.io/andandara/">
 <title>Invitación a andandará</title>
 <style>
@@ -16,7 +16,10 @@ a.s{color:#5FD3A6}.n{margin-top:32px;font-size:16px}h2{font-size:20px;margin:36p
 <footer>© 2027 Angellusdraco. Todos los derechos reservados.</footer>
 </main><script>
 function ver(){var m=/^#(ANDA-[A-Za-z0-9_-]{150,200}-FIN|[a-km-np-z2-9]{16})$/.exec(location.hash),$=function(i){return document.getElementById(i)};
-if(m)$('abrir').href='intent://invita/'+m[1]+'#Intent;scheme=andandara;package=es.nido.grupo;end';
+var ios=/iPhone|iPad|iPod/.test(navigator.userAgent)||(/Macintosh/.test(navigator.userAgent)&&navigator.maxTouchPoints>1);if(ios){$('n').hidden=true;$('v').style.display='none'}
+if(ios&&m){$('abrir').href='iphone/#'+m[1];$('d').textContent='En iPhone, andandará funciona desde Safari y se guarda en tu pantalla de inicio. No hace falta la App Store.'}
+else if(ios){$('abrir').href='iphone/';$('t').textContent='andandará';$('d').textContent='En iPhone, andandará funciona desde Safari y se guarda en tu pantalla de inicio. No hace falta la App Store.'}
+else if(m)$('abrir').href='intent://invita/'+m[1]+'#Intent;scheme=andandara;package=es.nido.grupo;end';
 else{$('abrir').hidden=true;$('t').textContent='andandará';$('d').textContent='Localízate con tus amigos. Si venías a aceptar una invitación, el enlace está incompleto: pide que te lo envíen otra vez.'}}
 ver();addEventListener('hashchange',function(){location.reload()});
 fetch('version.json').then(function(r){return r.json()}).then(function(j){document.getElementById('vt').textContent='Novedades de la versión '+j.version;j.notas.forEach(function(t){var l=document.createElement('li');l.textContent=t;document.getElementById('vl').appendChild(l)});document.getElementById('v').hidden=false}).catch(function(){});

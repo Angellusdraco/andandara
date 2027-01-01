@@ -1,10 +1,9 @@
 {
-  "codigo": 14,
-  "version": "0.13.1",
+  "codigo": 15,
+  "version": "0.14",
   "fecha": "2027-01-01",
   "notas": [
-    "Corregido: en pausa no llegaban los zumbidos",
-    "Enlaces de invitación cortos, con vista previa en WhatsApp",
-    "Las invitaciones sin aceptar caducan a los 7 días"
+    "Ayuda con buscador en el menú: qué hace cada botón, sus opciones y un consejo",
+    "Ya se puede invitar a amigos con iPhone, que la usan desde Safari"
   ]
 }

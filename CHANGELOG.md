@@ -4,6 +4,12 @@ Versiones de prueba para Android 13 o superior.
 
 **Numeración:** el segundo número sube con cada función nueva (0.7, 0.8…) y se añade un tercero si solo hay correcciones (0.8.1). La 1.0 será la primera versión estable, probada en varios móviles reales.
 
+## 0.14 (1 de enero de 2027)
+
+- Nueva ayuda con buscador en el menú: escribe el nombre de un botón o una función y verás qué hace, sus opciones y un consejo.
+- Primera versión de prueba para iPhone, desde Safari y sin App Store: grupo, mapa, zumbidos, lugares, rutas, fotos y ubicación en directo, con el mismo cifrado que en Android.
+- En iPhone, la ubicación se envía y los zumbidos se reciben solo con la app abierta. Un aviso lo explica y se puede ocultar.
+
 ## 0.13.1 (1 de enero de 2027)
 
 - Corregido: los zumbidos llegan aunque estés en pausa, sin ubicación o con el móvil recién reiniciado.
