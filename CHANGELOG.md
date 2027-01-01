@@ -2,6 +2,12 @@
 
 Versiones de prueba para Android 13 o superior.
 
+## 0.7 (1 de enero de 2027)
+
+- Al guardar un lugar puedes elegir cuánto mide, de 100 a 500 metros, con la zona dibujada en el mapa.
+- Tus lugares y tu casa se pueden cambiar de nombre, sitio o tamaño sin borrarlos.
+- Los avisos de salida tienen en cuenta el tamaño del lugar.
+
 ## 0.6 (1 de enero de 2027)
 
 - El zumbido suena cada vez más fuerte y más seguido, también con el móvil en silencio, hasta que se confirma con «Estoy aquí» o pasa 1 minuto.

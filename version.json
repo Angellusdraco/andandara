@@ -1,12 +1,10 @@
 {
-  "codigo": 6,
-  "version": "0.6",
+  "codigo": 7,
+  "version": "0.7",
   "fecha": "2027-01-01",
   "notas": [
-    "El zumbido suena cada vez más fuerte hasta que confirmas o pasa 1 minuto, también con el móvil en silencio",
-    "Botones nuevos: Zumbar, actualizar a tu amigo y actualizarte tú, con el mapa al máximo detalle",
-    "Dirección de cada ubicación, para copiarla, abrirla en Maps o compartirla",
-    "Fotos para reconocer a tus amigos",
-    "Corregido: las rutas pedidas no se veían en el mapa"
+    "Elige cuánto mide cada lugar favorito, de 100 a 500 metros, y míralo dibujado en el mapa",
+    "Cambia el nombre, el sitio o el tamaño de tus lugares y de tu casa",
+    "Los avisos de salida tienen en cuenta ese tamaño"
   ]
 }
