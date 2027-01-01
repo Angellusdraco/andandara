@@ -1,9 +1,10 @@
 {
-  "codigo": 15,
-  "version": "0.14",
+  "codigo": 16,
+  "version": "0.14.1",
   "fecha": "2027-01-01",
   "notas": [
-    "Ayuda con buscador en el menú: qué hace cada botón, sus opciones y un consejo",
-    "Ya se puede invitar a amigos con iPhone, que la usan desde Safari"
+    "Corregido: las invitaciones cortas no se encontraban al abrirlas",
+    "Ayuda con buscador en el menú",
+    "Ya se puede invitar a amigos con iPhone"
   ]
 }
