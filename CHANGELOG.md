@@ -4,6 +4,27 @@ Versiones de prueba para Android 13 o superior.
 
 **Numeración:** el segundo número sube con cada función nueva (0.7, 0.8…) y se añade un tercero si solo hay correcciones (0.8.1). La 1.0 será la primera versión estable, probada en varios móviles reales.
 
+## 0.12 (1 de enero de 2027)
+
+- El zumbido tiene un sonido grave, sin agudos, y se puede elegir entre tres.
+- Corregido: el amigo de prueba repetía zumbidos antiguos al abrir la app.
+- Un zumbido que llega con más de 2 minutos de retraso avisa, pero no suena.
+- Seguridad: al bloquearse la app se cierran también los paneles abiertos.
+- Seguridad: el contenido de la app no aparece en la lista de aplicaciones recientes.
+- Seguridad: conexiones sin cifrar prohibidas de forma explícita, también en la web.
+- Rendimiento: los cambios se guardan agrupados y en segundo plano.
+- Los nombres largos se muestran en dos líneas.
+
+## 0.11 (1 de enero de 2027)
+
+- Nueva imagen: el mapa ocupa toda la pantalla y el estado, los botones y la ficha flotan encima.
+- Acciones con icono, y textos que se ajustan para no cortarse con letra grande.
+- La ficha se pliega con un toque en la barra superior.
+- Botón siempre visible para ir a tu ubicación y actualizarla.
+- Guardar el sitio donde estás como lugar favorito, desde el inicio.
+- Menús y avisos en paneles con el mismo estilo.
+- El mapa de municipios sin conexión solo se carga cuando hace falta.
+
 ## 0.10 (1 de enero de 2027)
 
 - Corregido: el zumbido no sonaba en ninguna versión, solo vibraba.
