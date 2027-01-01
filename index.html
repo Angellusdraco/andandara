@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#0E2A2B">
+<title>Invitación a andandará</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:32px 24px;background:#0E2A2B;color:#E8EFE9;font:18px/1.5 system-ui,sans-serif}
+main{width:100%;max-width:420px;margin:auto}svg{width:96px;display:block;margin:0 0 20px -12px}h1{font-size:32px;line-height:1.15;margin:0 0 12px}p{margin:0 0 24px;color:#BFD3CC}
+a.b{display:block;text-align:center;text-decoration:none;font-weight:700;padding:16px;border-radius:28px;background:#5FD3A6;color:#0E2A2B}a.b:focus-visible,a.s:focus-visible{outline:3px solid #FFB347;outline-offset:3px}
+a.s{color:#5FD3A6}.n{margin-top:32px;font-size:16px}[hidden]{display:none!important}
+</style></head><body><main>
+<svg viewBox="24 24 60 56" aria-hidden="true"><path fill="#FFB347" d="M30 56h48a24 20 0 0 1-48 0z"/><circle fill="#5FD3A6" cx="43" cy="35" r="7"/><path fill="#5FD3A6" d="M35 53a9 9 0 0 1 17 0z"/><circle fill="#E8EFE9" cx="65" cy="35" r="7"/><path fill="#E8EFE9" d="M56 53a9 9 0 0 1 17 0z"/></svg>
+<h1 id="t">Te han invitado a un grupo</h1><p id="d">Abre la invitación en andandará y decide si la aceptas.</p>
+<a class="b" id="abrir" href="#">Abrir andandará</a>
+<p class="n" id="n">¿Aún no la tienes? <a class="s" href="andandara.apk" download>Descárgala para Android 13 o superior</a>, instálala y vuelve a pulsar el enlace de la invitación.</p>
+</main><script>
+function ver(){var m=/^#(ANDA-[A-Za-z0-9_-]{150,200}-FIN)$/.exec(location.hash),$=function(i){return document.getElementById(i)};
+if(m)$('abrir').href='intent://invita/'+m[1]+'#Intent;scheme=andandara;package=es.nido.grupo;end';
+else{$('abrir').hidden=true;$('t').textContent='Este enlace está incompleto';$('d').textContent='Pide a tu amigo que te envíe la invitación otra vez.'}}
+ver();addEventListener('hashchange',function(){location.reload()});
+</script></body></html>
