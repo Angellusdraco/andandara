@@ -1,11 +1,10 @@
 {
-  "codigo": 19,
-  "version": "0.17",
+  "codigo": 20,
+  "version": "0.17.1",
   "fecha": "2027-01-02",
   "notas": [
-    "andandará estrena nombre interno y firma propios",
-    "Trae sola tus amigos, lugares y ajustes de la app anterior",
-    "Cuando esté todo aquí, puedes desinstalar la antigua"
+    "Corregido: al cambiar de app, las pantallas «Trae tus datos» y «se ha mudado» podían enviarte de una a otra sin salida",
+    "La app antigua guarda 7 días una copia por si la nueva la necesita"
   ],
-  "sha": "23bb3dd3060e90630fe80da2a354a47628d2390b3bc209aee44f244b5864a0f6"
+  "sha": "582a01e356d5a038919a77dcc4e0a08762995ca13b68d05006d65eee92d037fa"
 }

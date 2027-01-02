@@ -1,9 +1,9 @@
 {
-  "codigo": 19,
-  "version": "0.17",
+  "codigo": 20,
+  "version": "0.17.1",
   "fecha": "2027-01-02",
   "notas": [
     "andandará se muda a una app nueva. Ábrela para terminar: traerá tus amigos y tus lugares"
   ],
-  "sha": "aaf684bf943297ebc5dde6b3e919512b01d735c6ede94b2b2f96e96253cd8526"
+  "sha": "e38da81a1212480ee77213d1ebe35020e798db5d50ccdac69d3cc9157db366ab"
 }

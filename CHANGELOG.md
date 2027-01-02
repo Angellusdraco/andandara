@@ -4,6 +4,11 @@ Versiones de prueba para Android 13 o superior.
 
 **Numeración:** el segundo número sube con cada función nueva (0.7, 0.8…) y se añade un tercero si solo hay correcciones (0.8.1). La 1.0 será la primera versión estable, probada en varios móviles reales.
 
+## 0.17.1 (2 de enero de 2027)
+
+- Corregido: al cambiar de app, las pantallas «Trae tus datos» y «andandará se ha mudado» podían enviarte de una a otra sin salida.
+- La app antigua guarda durante 7 días una copia cifrada de tus datos, por si la nueva los pierde y los vuelve a pedir.
+
 ## 0.17 (2 de enero de 2027)
 
 - La app de Android estrena nombre interno, `com.andandara.app`, y firma propia. Android la trata como una app nueva.
