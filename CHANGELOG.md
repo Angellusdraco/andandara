@@ -4,6 +4,16 @@ Versiones de prueba para Android 13 o superior.
 
 **Numeración:** el segundo número sube con cada función nueva (0.7, 0.8…) y se añade un tercero si solo hay correcciones (0.8.1). La 1.0 será la primera versión estable, probada en varios móviles reales.
 
+## 0.16 (2 de enero de 2027)
+
+- Corregido: la ubicación en directo y la programada no se actualizaban si el móvil estaba quieto. En directo se envía cada 15 segundos en movimiento y cada 30 parado.
+- Ver la ubicación programada de alguien ya no necesita que la acepte. Esa persona recibe siempre un aviso, lo ve en la notificación fija y puede pararlo. Cada uno puede volver a «preguntar siempre» en las opciones de cada amigo.
+- Actividad en tres pestañas: zumbidos, programación y otros. El iPhone ya tiene actividad.
+- Las claves de cifrado de cada pareja de amigos se renuevan solas cada 7 días.
+- La app avisa cuando un amigo tiene la app del iPhone cerrada, o cuando su móvil está conectado pero no puede enviar su ubicación.
+- Permiso opcional para volver a compartir tras reiniciar el móvil o actualizarse la app.
+- Corregido: el amigo de prueba zumbaba al recibir cualquier aviso.
+
 ## 0.15 (1 de enero de 2027)
 
 - Servicio de mensajes propio en Cloudflare, para Android y iPhone. Reparte los mensajes ya cifrados, no puede leerlos y los borra a las 12 horas. Desaparece el tope de 250 mensajes al día.

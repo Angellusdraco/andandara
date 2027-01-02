@@ -1,12 +1,13 @@
 {
-  "codigo": 17,
-  "version": "0.15",
-  "fecha": "2027-01-01",
+  "codigo": 18,
+  "version": "0.16",
+  "fecha": "2027-01-02",
   "notas": [
-    "Servicio de mensajes propio: más rápido y sin el tope de 250 mensajes al día",
-    "El iPhone ya puede enviar y conectar con vosotros",
-    "La app puede actualizarse sola y enseñarte las novedades",
-    "Importante: todo el grupo tiene que instalar esta versión"
+    "El directo y la ubicación programada ya se actualizan de verdad, también con el móvil quieto",
+    "Ya no hay que aceptar que te sigan: recibes un aviso y puedes pararlo. En las opciones de cada amigo puedes pedir que te pregunte",
+    "Actividad con pestañas: zumbidos, programación y otros. También en iPhone",
+    "Las claves de cifrado cambian solas cada 7 días",
+    "El amigo de prueba ya no te zumba cuando no toca"
   ],
-  "sha": "809403d1ccd9c07f944fcbd8c02c97b47fd57c1c5eb58bbc29c48c06619f6237"
+  "sha": "62563f6192eb158b466252f650d5e41fe827a59029b0e3975ed8a82b4f3956af"
 }
