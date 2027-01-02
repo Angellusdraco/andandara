@@ -4,6 +4,12 @@ Versiones de prueba para Android 13 o superior.
 
 **Numeración:** el segundo número sube con cada función nueva (0.7, 0.8…) y se añade un tercero si solo hay correcciones (0.8.1). La 1.0 será la primera versión estable, probada en varios móviles reales.
 
+## 0.17 (2 de enero de 2027)
+
+- La app de Android estrena nombre interno, `com.andandara.app`, y firma propia. Android la trata como una app nueva.
+- Si tienes la anterior, se actualiza y te ofrece instalar esta. Trae sola tus amigos, lugares y ajustes, y no borra nada hasta que esté todo aquí. Hay que dar los permisos otra vez.
+- La versión para iPhone no cambia.
+
 ## 0.16 (2 de enero de 2027)
 
 - Corregido: la ubicación en directo y la programada no se actualizaban si el móvil estaba quieto. En directo se envía cada 15 segundos en movimiento y cada 30 parado.

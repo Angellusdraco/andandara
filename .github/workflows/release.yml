@@ -1,9 +1,9 @@
-# Crea una Release con el APK cada vez que se publica una versión nueva (cuando cambia version.json).
+# Crea una Release con el APK cada vez que se publica una versión nueva (cuando cambia app/version.json).
 name: Release
 on:
   push:
     branches: [main]
-    paths: [version.json]
+    paths: [app/version.json]
   workflow_dispatch:
 permissions:
   contents: write
@@ -17,7 +17,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          V=$(jq -r .version version.json); SHA=$(jq -r .sha version.json)
+          cp CHANGELOG.md app/; cd app; V=$(jq -r .version version.json); SHA=$(jq -r .sha version.json)
           [[ "$V" =~ ^[0-9]+(\.[0-9]+){1,2}$ ]] || { echo "Versión rara: $V"; exit 1; }
           echo "$SHA  andandara.apk" | sha256sum -c -
           if gh release view "v$V" >/dev/null 2>&1; then echo "La v$V ya existe"; exit 0; fi

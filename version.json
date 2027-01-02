@@ -1,13 +1,9 @@
 {
-  "codigo": 18,
-  "version": "0.16",
+  "codigo": 19,
+  "version": "0.17",
   "fecha": "2027-01-02",
   "notas": [
-    "El directo y la ubicación programada ya se actualizan de verdad, también con el móvil quieto",
-    "Ya no hay que aceptar que te sigan: recibes un aviso y puedes pararlo. En las opciones de cada amigo puedes pedir que te pregunte",
-    "Actividad con pestañas: zumbidos, programación y otros. También en iPhone",
-    "Las claves de cifrado cambian solas cada 7 días",
-    "El amigo de prueba ya no te zumba cuando no toca"
+    "andandará se muda a una app nueva. Ábrela para terminar: traerá tus amigos y tus lugares"
   ],
-  "sha": "62563f6192eb158b466252f650d5e41fe827a59029b0e3975ed8a82b4f3956af"
+  "sha": "aaf684bf943297ebc5dde6b3e919512b01d735c6ede94b2b2f96e96253cd8526"
 }
